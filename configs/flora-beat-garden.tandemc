@@ -1,0 +1,726 @@
+{
+  "format": "Tandem-Config-v2",
+  "version": "1.2",
+  "metadata": {
+    "appVersion": "1.0.06",
+    "author": "Cohen Concepts",
+    "name": "Flora Beat Garden",
+    "description": "Four macro knobs above a 12-pad performance drum surface, enclosed by a Flora panel whose visual treatment follows the active theme tokens.",
+    "createdAt": "2026-08-19T00:47:00Z",
+    "category": "Canvas Mode",
+    "compatibility": {
+      "minimumAppVersion": "1.0.05",
+      "platformRequirements": [
+        "iOS 17.0"
+      ],
+      "requiredFeatures": []
+    },
+    "tags": [
+      "factory",
+      "drums",
+      "flora",
+      "pads",
+      "panel"
+    ]
+  },
+  "contents": {
+    "canvasPresets": [
+      {
+        "id": "C245A7E2-EF59-4D63-9DF4-7F163F761C0F",
+        "name": "Flora Beat Garden",
+        "createdAt": "2026-08-19T00:47:00Z",
+        "canvasOffset": [
+          0.0,
+          0.0
+        ],
+        "canvasScale": 1.0,
+        "components": [
+          {
+            "componentId": "panel-flora1",
+            "id": "2B0F6701-6B0C-45CA-8327-D14EA910E7E9",
+            "label": "",
+            "position": [
+              470.0,
+              430.0
+            ],
+            "scale": 1.0,
+            "size": [
+              860.0,
+              780.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {},
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar"
+            }
+          },
+          {
+            "componentId": "knob-flora2",
+            "id": "8A4FD2EE-AE10-4B4F-A658-40088FB23018",
+            "label": "Tone",
+            "position": [
+              180.0,
+              140.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "97FC55A4-217E-40BF-82B7-FA58C28D0EFF",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Tone",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 70
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "knob-flora2",
+            "id": "BEA0E279-E457-480B-B5F0-1A0FC301762E",
+            "label": "Decay",
+            "position": [
+              370.0,
+              140.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "AB7BDC35-D34A-4C13-B05E-5F67E9CC1F26",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Decay",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 71
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "knob-flora2",
+            "id": "CDE083CB-8260-4AB7-9A01-FA747500962F",
+            "label": "Drive",
+            "position": [
+              560.0,
+              140.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "43FB3B3A-EB7A-419E-9B25-5034C6FA76E7",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Drive",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 72
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "knob-flora2",
+            "id": "DD077ADC-C27D-4B58-837E-BA923BE3C5E2",
+            "label": "FX",
+            "position": [
+              750.0,
+              140.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "A1E70CC5-216A-4DF3-83EC-639F6770730F",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "FX",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 73
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "2DBCAEFD-6C16-4874-BD59-6A4D72695C2C",
+            "label": "Kick",
+            "position": [
+              180.0,
+              320.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "35A0B10C-5C35-43F3-9299-25CE6124F5CB",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Kick",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 36,
+                    "noteNumber": 36,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "1A025AAD-83CB-4451-9929-B740CD91A656",
+            "label": "Side",
+            "position": [
+              370.0,
+              320.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "576C54EC-A17E-4F96-8D6E-1621404818A5",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Side",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 37,
+                    "noteNumber": 37,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "7F00E4AE-3153-4B74-9232-8933DA0B2E99",
+            "label": "Snare",
+            "position": [
+              560.0,
+              320.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "84BE991B-8E9E-4EA4-9C1B-2A7DB9CD9330",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Snare",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 38,
+                    "noteNumber": 38,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "843C5F4B-851B-4C7A-86FB-3FE82B1FB902",
+            "label": "Clap",
+            "position": [
+              750.0,
+              320.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "95B4D1D3-E8ED-4438-AF6D-78A7D77AADBA",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Clap",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 39,
+                    "noteNumber": 39,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "2E58C6B3-0B64-4E5B-93F0-10B562ADEFD9",
+            "label": "Closed HH",
+            "position": [
+              180.0,
+              500.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "B03E5FA2-C831-48FC-84B3-48669C318B34",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Closed HH",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 42,
+                    "noteNumber": 42,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "78D563BD-8606-4A11-A819-93D16E35BD8F",
+            "label": "Pedal HH",
+            "position": [
+              370.0,
+              500.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "5A8856E5-5606-4CE3-95F5-CA7B1B43B08C",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Pedal HH",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 44,
+                    "noteNumber": 44,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "872F70DB-50B1-469C-AEB5-B03B6C10E300",
+            "label": "Open HH",
+            "position": [
+              560.0,
+              500.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "C96954F6-7C5A-452D-BBD1-652260ACDDD5",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Open HH",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 46,
+                    "noteNumber": 46,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "C89DC513-0042-4ECB-A7A8-1693B4E11350",
+            "label": "Low Tom",
+            "position": [
+              750.0,
+              500.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "FDC8F1F3-F63C-406A-BD0D-5592B9982750",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Low Tom",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 45,
+                    "noteNumber": 45,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "6A12E500-F656-49C6-BC59-77C2E2AA1882",
+            "label": "Mid Tom",
+            "position": [
+              180.0,
+              680.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "33E0CC0B-142B-4126-8AAF-59B64C527692",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Mid Tom",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 47,
+                    "noteNumber": 47,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "40853337-18B9-4102-90FC-2AC014DEBA30",
+            "label": "High Tom",
+            "position": [
+              370.0,
+              680.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "E0967AB9-D6B2-4EE6-8379-3BA51FF2E3C7",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "High Tom",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 50,
+                    "noteNumber": 50,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "C6416125-C7BD-4B70-A443-BE84DEAB5B87",
+            "label": "Crash",
+            "position": [
+              560.0,
+              680.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "F2150210-17F8-4F16-AF08-E57655FE133F",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Crash",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 49,
+                    "noteNumber": 49,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          },
+          {
+            "componentId": "drumpad-flora",
+            "id": "C3DBC528-5A69-4387-8070-CA0BECB113A7",
+            "label": "Ride",
+            "position": [
+              750.0,
+              680.0
+            ],
+            "scale": 0.75,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "F908A7B1-0D3A-4143-A11C-1738E0D979FE",
+                    "destinationType": "Note On",
+                    "channel": 10,
+                    "label": "Ride",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 51,
+                    "noteNumber": 51,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 10,
+              "destinationType": "Note On",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "velocity": 127,
+              "buttonBehavior": "momentary",
+              "triggerMode": "midi"
+            }
+          }
+        ]
+      }
+    ],
+    "focusPresets": []
+  },
+  "validation": {
+    "checksum": "RmxvcmEgQmVhdCBH",
+    "componentCount": 17
+  }
+}

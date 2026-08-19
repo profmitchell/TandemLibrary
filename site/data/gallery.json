@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-01-19T14:54:52.392Z",
+  "generatedAt": "2026-08-19T14:38:31.072Z",
   "repo": "YOUR_GITHUB_USERNAME/TandemLibrary",
   "branch": "main",
   "themes": [
@@ -1789,6 +1789,30 @@
       "updatedAt": "2026-01-19T14:49:09.559Z"
     },
     {
+      "slug": "pale",
+      "title": "Pale",
+      "description": "Tandem theme.",
+      "tags": [
+        "user-generated",
+        "theme-builder",
+        "minimal"
+      ],
+      "colors": [
+        "#8794AA",
+        "#232A37",
+        "#D6DAE7",
+        "#151517",
+        "#232527",
+        "#27292D"
+      ],
+      "colorCategory": "neutral",
+      "isPack": false,
+      "previewUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/previews/themes/pale.png",
+      "downloadUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/themes/pale.tandemt",
+      "sourceUrl": "https://github.com/YOUR_GITHUB_USERNAME/TandemLibrary/blob/main/themes/pale.tandemt",
+      "updatedAt": "2026-08-19T14:38:18.870Z"
+    },
+    {
       "slug": "platinum_silver_pack",
       "title": "Platinum Silver Pack",
       "description": "Sophisticated platinum and silver themes with pearl accents",
@@ -2670,5 +2694,58 @@
       "updatedAt": "2026-01-19T14:49:09.562Z"
     }
   ],
-  "configs": []
+  "configs": [
+    {
+      "slug": "dotted-macro-matrix",
+      "title": "Dotted Macro Matrix",
+      "description": "Eight macros, four performance gates, and a wide master control inside a dotted halftone chassis. No preset-level colors are stored.",
+      "tags": [],
+      "colors": [],
+      "colorCategory": "neutral",
+      "isPack": false,
+      "previewUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/previews/configs/dotted-macro-matrix.png",
+      "downloadUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/configs/dotted-macro-matrix.tandemc",
+      "sourceUrl": "https://github.com/YOUR_GITHUB_USERNAME/TandemLibrary/blob/main/configs/dotted-macro-matrix.tandemc",
+      "updatedAt": "2026-08-19T14:38:18.851Z"
+    },
+    {
+      "slug": "flora-beat-garden",
+      "title": "Flora Beat Garden",
+      "description": "Four macro knobs above a 12-pad performance drum surface, enclosed by a Flora panel whose visual treatment follows the active theme tokens.",
+      "tags": [],
+      "colors": [],
+      "colorCategory": "neutral",
+      "isPack": false,
+      "previewUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/previews/configs/flora-beat-garden.png",
+      "downloadUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/configs/flora-beat-garden.tandemc",
+      "sourceUrl": "https://github.com/YOUR_GITHUB_USERNAME/TandemLibrary/blob/main/configs/flora-beat-garden.tandemc",
+      "updatedAt": "2026-08-19T14:38:18.859Z"
+    },
+    {
+      "slug": "minimal-dual-xy-rack",
+      "title": "Minimal Dual XY Rack",
+      "description": "A sparse performance rack: four endless encoders, two large XY pads, and four momentary triggers inside a Minimal panel.",
+      "tags": [],
+      "colors": [],
+      "colorCategory": "neutral",
+      "isPack": false,
+      "previewUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/previews/configs/minimal-dual-xy-rack.png",
+      "downloadUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/configs/minimal-dual-xy-rack.tandemc",
+      "sourceUrl": "https://github.com/YOUR_GITHUB_USERNAME/TandemLibrary/blob/main/configs/minimal-dual-xy-rack.tandemc",
+      "updatedAt": "2026-08-19T14:38:18.863Z"
+    },
+    {
+      "slug": "neumorphic-console-5",
+      "title": "Neumorphic Console 5",
+      "description": "Five-channel console enclosed in a single Neumorphic chassis panel. Geometry and style are palette-independent; active Tandem theme tokens supply all colors.",
+      "tags": [],
+      "colors": [],
+      "colorCategory": "neutral",
+      "isPack": false,
+      "previewUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/previews/configs/neumorphic-console-5.png",
+      "downloadUrl": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/TandemLibrary/main/configs/neumorphic-console-5.tandemc",
+      "sourceUrl": "https://github.com/YOUR_GITHUB_USERNAME/TandemLibrary/blob/main/configs/neumorphic-console-5.tandemc",
+      "updatedAt": "2026-08-19T14:38:18.866Z"
+    }
+  ]
 }

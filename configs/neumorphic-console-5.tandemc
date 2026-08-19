@@ -1,0 +1,1065 @@
+{
+  "format": "Tandem-Config-v2",
+  "version": "1.2",
+  "metadata": {
+    "appVersion": "1.0.06",
+    "author": "Cohen Concepts",
+    "name": "Neumorphic Console 5",
+    "description": "Five-channel console enclosed in a single Neumorphic chassis panel. Geometry and style are palette-independent; active Tandem theme tokens supply all colors.",
+    "createdAt": "2026-08-19T00:47:00Z",
+    "category": "Canvas Mode",
+    "compatibility": {
+      "minimumAppVersion": "1.0.05",
+      "platformRequirements": [
+        "iOS 17.0"
+      ],
+      "requiredFeatures": []
+    },
+    "tags": [
+      "factory",
+      "mixer",
+      "neumorphic",
+      "panel",
+      "console"
+    ]
+  },
+  "contents": {
+    "canvasPresets": [
+      {
+        "id": "9B8CD767-CEB3-44FE-B60C-C5E3D666D9E0",
+        "name": "Neumorphic Console 5",
+        "createdAt": "2026-08-19T00:47:00Z",
+        "canvasOffset": [
+          0.0,
+          0.0
+        ],
+        "canvasScale": 1.0,
+        "components": [
+          {
+            "componentId": "panel-neumorphic1",
+            "id": "8598635F-E822-4E5C-B7EF-46B944A27F49",
+            "label": "",
+            "position": [
+              465.0,
+              420.0
+            ],
+            "scale": 1.0,
+            "size": [
+              830.0,
+              780.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {},
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar"
+            }
+          },
+          {
+            "componentId": "knob-neumorphic2",
+            "id": "32BA41C6-6BCD-42E8-B6AD-DA996B9E7836",
+            "label": "Pan 1",
+            "position": [
+              175.0,
+              130.0
+            ],
+            "scale": 0.85,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "5C9A3D3D-8CC0-4679-BA77-9DCFDD7E11DB",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Pan 1",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 20
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "slider-neumorphic2",
+            "id": "ED7847C8-026C-4170-AE19-11A21FC55F28",
+            "label": "Volume 1",
+            "position": [
+              175.0,
+              330.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              138.0
+            ],
+            "value": 0.72,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "42494014-89B4-43C8-BD3B-29C379A65718",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Volume 1",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 21
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "orientation": "vertical"
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "A1B94A5C-63C1-4F74-8ED3-061B7012F564",
+            "label": "Solo 1",
+            "position": [
+              175.0,
+              520.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "73FDFC27-B523-4E48-8655-8725BA53CA04",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Solo 1",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 22,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "0160A3A3-7716-4E5C-96CC-66CC7BA8A9BC",
+            "label": "Mute 1",
+            "position": [
+              175.0,
+              625.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "E7672AC5-B5C0-4447-AEE7-89CFB3D31465",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Mute 1",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 23,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "DC2431FE-10D4-44A0-BCE4-259F868027A6",
+            "label": "Arm 1",
+            "position": [
+              175.0,
+              730.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "5DA09667-1885-45B4-BE6F-16648A83217B",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Arm 1",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 24,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "knob-neumorphic2",
+            "id": "03D5DA0B-23FF-4106-BB17-80D210428335",
+            "label": "Pan 2",
+            "position": [
+              320.0,
+              130.0
+            ],
+            "scale": 0.85,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "F8D45CCB-B604-4321-B8C3-FD4BB0569D0F",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Pan 2",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 25
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "slider-neumorphic2",
+            "id": "EF7B2BF3-376D-4908-9DA7-BFB5806F28C4",
+            "label": "Volume 2",
+            "position": [
+              320.0,
+              330.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              138.0
+            ],
+            "value": 0.72,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "1E79D36C-F80B-4C70-8218-16833083B933",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Volume 2",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 26
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "orientation": "vertical"
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "9C0ADAF4-CB13-49F5-BCEB-4FFD0083E4BC",
+            "label": "Solo 2",
+            "position": [
+              320.0,
+              520.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "EE87B832-6A9B-4A9B-9D52-F78095C9D21F",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Solo 2",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 27,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "4DE38269-6663-4DE5-8A04-E052F5BD163E",
+            "label": "Mute 2",
+            "position": [
+              320.0,
+              625.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "7B4306C6-520D-44FC-9933-9F25E5B66D72",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Mute 2",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 28,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "05D02741-CBA3-4073-BFEC-3AF467F540B1",
+            "label": "Arm 2",
+            "position": [
+              320.0,
+              730.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "F12FF4DC-3E49-4F73-B28E-165E09FFD323",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Arm 2",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 29,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "knob-neumorphic2",
+            "id": "3874BB4D-DDA8-4368-898D-2AD9D0294FD4",
+            "label": "Pan 3",
+            "position": [
+              465.0,
+              130.0
+            ],
+            "scale": 0.85,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "B54096EF-799E-43EF-B174-5BEB59C9AF5B",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Pan 3",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 30
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "slider-neumorphic2",
+            "id": "C4399B60-E811-4603-B33A-B907902268FF",
+            "label": "Volume 3",
+            "position": [
+              465.0,
+              330.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              138.0
+            ],
+            "value": 0.72,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "447A61BD-5F92-4B98-8979-CFF0A4F4AF5D",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Volume 3",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 31
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "orientation": "vertical"
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "5AEE9021-F0CB-4421-BC9A-9BED21142BD3",
+            "label": "Solo 3",
+            "position": [
+              465.0,
+              520.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "CEE5FDC8-3458-4B44-B970-511331921ADE",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Solo 3",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 32,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "4F043E03-0273-4432-ADB6-1268CD28125E",
+            "label": "Mute 3",
+            "position": [
+              465.0,
+              625.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "4A875DE9-76C7-4A61-B4A9-57324EBDC95E",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Mute 3",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 33,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "F3A9B2A0-B2FF-4208-B0BD-0CC469800D0C",
+            "label": "Arm 3",
+            "position": [
+              465.0,
+              730.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "1E3E57BE-EDA8-4482-906C-EAFED6EA71EF",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Arm 3",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 34,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "knob-neumorphic2",
+            "id": "C6D4069D-4F94-4CA3-B376-B87FD70DB811",
+            "label": "Pan 4",
+            "position": [
+              610.0,
+              130.0
+            ],
+            "scale": 0.85,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "F1CD2D9B-1D58-4778-A8DE-E17B1BC920F6",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Pan 4",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 35
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "slider-neumorphic2",
+            "id": "AD7F49B9-DA16-44E8-96D4-FFD3D042EEA7",
+            "label": "Volume 4",
+            "position": [
+              610.0,
+              330.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              138.0
+            ],
+            "value": 0.72,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "97AC426A-B95A-45F1-B91D-E3FDD3F5EF9C",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Volume 4",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 36
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "orientation": "vertical"
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "6715BF37-5F2C-4878-BD8C-C49C49EF8BD4",
+            "label": "Solo 4",
+            "position": [
+              610.0,
+              520.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "025AE909-2ABB-418C-B9CC-EF88135B13E5",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Solo 4",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 37,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "F0B54412-645C-41D4-97A8-52EF8938297A",
+            "label": "Mute 4",
+            "position": [
+              610.0,
+              625.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "A9F89965-EFC4-4E51-927B-64779BF78FF0",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Mute 4",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 38,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "C19D5C5E-897C-4050-94EF-B07F29A32768",
+            "label": "Arm 4",
+            "position": [
+              610.0,
+              730.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "15A280C6-C830-4534-B54F-DD67761B9BA0",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Arm 4",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 39,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "knob-neumorphic2",
+            "id": "1C201680-E6A0-45FC-8097-AA312C57E2CE",
+            "label": "Pan 5",
+            "position": [
+              755.0,
+              130.0
+            ],
+            "scale": 0.85,
+            "size": [
+              108.0,
+              108.0
+            ],
+            "value": 0.5,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "FDE8BD0D-DA87-4B57-82FB-DBE135736DE7",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Pan 5",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 40
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "knobPolarity": "linear"
+            }
+          },
+          {
+            "componentId": "slider-neumorphic2",
+            "id": "E73DB65B-5188-4BD7-8472-E7EB646C8300",
+            "label": "Volume 5",
+            "position": [
+              755.0,
+              330.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              138.0
+            ],
+            "value": 0.72,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "F8064F32-1943-4CB6-9D83-2086B03399AF",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Volume 5",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 41
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "orientation": "vertical"
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "F5E49CF6-2A56-42EF-90BE-3A527E1412B2",
+            "label": "Solo 5",
+            "position": [
+              755.0,
+              520.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "57E9A643-67D0-44D8-AD32-765275B96C70",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Solo 5",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 42,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "567A46B0-BEA1-4DBE-9DCB-5F5266732A37",
+            "label": "Mute 5",
+            "position": [
+              755.0,
+              625.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "D9B570FA-12E6-4F48-873E-8FEFEEAD5EFA",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Mute 5",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 43,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          },
+          {
+            "componentId": "button-neumorphic",
+            "id": "627E0560-D711-4723-8ACC-3D8EB083D937",
+            "label": "Arm 5",
+            "position": [
+              755.0,
+              730.0
+            ],
+            "scale": 0.85,
+            "size": [
+              54.0,
+              54.0
+            ],
+            "value": 0.0,
+            "midiConfig": {
+              "axisDestinations": {
+                "primary": [
+                  {
+                    "id": "889A896A-D7BF-414A-A3D5-63049A7FF747",
+                    "destinationType": "CC",
+                    "channel": 1,
+                    "label": "Arm 5",
+                    "outputRangeLow": 0,
+                    "outputRangeHigh": 127,
+                    "polarity": "unipolar",
+                    "isActive": true,
+                    "ccNumber": 44,
+                    "velocity": 127
+                  }
+                ]
+              },
+              "channel": 1,
+              "destinationType": "CC",
+              "outputRangeLow": 0,
+              "outputRangeHigh": 127,
+              "polarity": "unipolar",
+              "buttonBehavior": "toggle",
+              "triggerMode": "midi",
+              "velocity": 127
+            }
+          }
+        ]
+      }
+    ],
+    "focusPresets": []
+  },
+  "validation": {
+    "checksum": "TmV1bW9ycGhpYyBD",
+    "componentCount": 26
+  }
+}
